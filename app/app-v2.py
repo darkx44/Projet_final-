@@ -15,7 +15,7 @@ DB_PATH = os.path.join(ROOT_DIR, "data", "database", "bulletins_climato.db")
 
 KOBO_URL = "https://ee.kobotoolbox.org/x/NSC8DvQA"
 GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeSZxGpWu3xx_GWSiMALeEVrp61sHxZS2XHqZTK3GUgo7NuPg/viewform?usp=publish-editor"
-VIDEO_URL = "https://zoom.us/"
+VIDEO_URL = "https://drive.google.com/file/d/1LCOf2ZqlVQProxnx040h6Eivjfy3islw/view?usp=sharing"
 
 
 def lire_csv(chemin):
